@@ -1,0 +1,137 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проєкти — UrbanCore | Портфоліо генпідрядника</title>
+    <meta name="description" content="Реалізовані об'єкти UrbanCore: бізнес-центри, логістичні хаби, житлові комплекси, інфраструктурні проєкти.">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@600;700;800;900&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <img src="assets/icons/logo.svg" alt="UrbanCore" class="logo__img">
+                <span class="logo__text">Urban<span class="logo__accent">Core</span></span>
+            </a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Головна</a></li>
+                    <li><a href="about.html" class="nav__link">Про нас</a></li>
+                    <li><a href="projects.html" class="nav__link active">Проєкти</a></li>
+                    <li><a href="contact.html" class="nav__link">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <a href="contact.html" class="btn btn--outline-primary btn--sm">Тендерний відділ</a>
+                <button class="burger" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ========== PAGE HEADER ========== -->
+        <section class="page-header">
+            <div class="container" data-aos="fade-up">
+                <h1>Наші <span class="text-accent">проєкти</span></h1>
+                <p>140+ реалізованих об'єктів — від бізнес-центрів до інфраструктурних споруд</p>
+            </div>
+        </section>
+
+        <!-- ========== PROJECTS FILTER ========== -->
+        <section class="projects-section">
+            <div class="container">
+                <div class="projects__filter" data-aos="fade-up">
+                    <button class="filter-btn active" data-filter="all">Всі проєкти</button>
+                    <button class="filter-btn" data-filter="commercial">Комерційні</button>
+                    <button class="filter-btn" data-filter="industrial">Промислові</button>
+                    <button class="filter-btn" data-filter="residential">Житлові</button>
+                    <button class="filter-btn" data-filter="infrastructure">Інфраструктурні</button>
+                </div>
+
+                <div class="projects__list" id="projects-list"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <div class="logo">
+                        <span class="logo__text">Urban<span class="logo__accent">Core</span></span>
+                    </div>
+                    <p class="footer__mission">Інженерна точність, що трансформує міста.</p>
+                    <p class="footer__copyright">© 2026 UrbanCore Construction.<br>Всі права захищено.</p>
+                </div>
+                
+                <div class="footer__nav">
+                    <h4 class="footer__title">Навігація</h4>
+                    <ul class="footer__list">
+                        <li><a href="about.html">Про компанію</a></li>
+                        <li><a href="projects.html">Реалізовані об'єкти</a></li>
+                        <li><a href="contact.html">Тендерному комітету</a></li>
+                        <li><a href="index.html#tender-form">Надіслати ТЗ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__contacts">
+                    <h4 class="footer__title">Контакти</h4>
+                    <p class="footer__contact-item">
+                        <span>📧 Тендерний відділ:</span>
+                        <a href="mailto:tender@urbancore.com">tender@urbancore.com</a>
+                    </p>
+                    <p class="footer__contact-item">
+                        <span>📞 Головний офіс:</span>
+                        <a href="tel:+380441234567">+380 (44) 123-45-67</a>
+                    </p>
+                    <p class="footer__contact-item">
+                        <span>📍 Адреса:</span>
+                        м. Київ, вул. Архітекторська, 15
+                    </p>
+                </div>
+
+                <div class="footer__social">
+                    <h4 class="footer__title">Соціальні мережі</h4>
+                    <div class="footer__social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <a href="assets/docs/privacy-policy.pdf" target="_blank">Політика конфіденційності</a>
+                <a href="#">Умови використання</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    
+    <script>
+        AOS.init({ duration: 800, once: true, offset: 100 });
+    </script>
+</body>
+</html>

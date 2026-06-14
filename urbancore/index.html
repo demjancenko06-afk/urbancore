@@ -1,0 +1,441 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanCore — Інженерна точність. Масштабне будівництво</title>
+    <meta name="description" content="Генеральний підряд, проєктування та зведення об'єктів будь-якої складності від компанії UrbanCore.">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@600;700;800;900&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <img src="assets/icons/logo.svg" alt="UrbanCore" class="logo__img">
+                <span class="logo__text">Urban<span class="logo__accent">Core</span></span>
+            </a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link active">Головна</a></li>
+                    <li><a href="about.html" class="nav__link">Про нас</a></li>
+                    <li><a href="projects.html" class="nav__link">Проєкти</a></li>
+                    <li><a href="contact.html" class="nav__link">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <a href="contact.html" class="btn btn--outline-primary btn--sm">Тендерний відділ</a>
+                <button class="burger" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ========== HERO SECTION ========== -->
+        <section class="hero">
+            <div class="hero__bg">
+                <div class="hero__overlay"></div>
+                <video autoplay muted loop playsinline poster="assets/images/hero-bg.jpg">
+                    <source src="assets/video/construction-bg.mp4" type="video/mp4">
+                </video>
+            </div>
+            
+            <div class="container hero__content">
+                <div class="hero__text" data-aos="fade-up" data-aos-duration="1000">
+                    <span class="hero__badge">Генеральний підряд • Інжиніринг • EPC-контракти</span>
+                    <h1 class="hero__title">
+                        Інженерна <span class="hero__title-accent">точність.</span><br>
+                        Масштабне <span class="hero__title-accent">будівництво.</span>
+                    </h1>
+                    <p class="hero__subtitle">
+                        Проєктування та зведення інфраструктурних, промислових та цивільних об'єктів 
+                        за міжнародними стандартами ISO.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#tender-form" class="btn btn--primary btn--lg">Обговорити проєкт</a>
+                        <a href="projects.html" class="btn btn--outline-light btn--lg">Портфоліо</a>
+                    </div>
+                </div>
+
+                <!-- Статистика прямо на hero -->
+                <div class="hero__stats" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-item">
+                        <div class="stat-item__number">12<span>+</span></div>
+                        <div class="stat-item__label">років генпідряду в Європі</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-item__number">140<span>+</span></div>
+                        <div class="stat-item__label">реалізованих об'єктів</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-item__number">450<span>+</span></div>
+                        <div class="stat-item__label">одиниць власної техніки</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-item__number">ISO</div>
+                        <div class="stat-item__label">9001 • 14001 • 45001</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Scroll indicator -->
+            <div class="hero__scroll">
+                <span>Scroll</span>
+                <div class="hero__scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- ========== CLIENTS / PARTNERS ========== -->
+        <section class="partners">
+            <div class="container">
+                <p class="partners__title">Нам довіряють лідери ринку</p>
+                <div class="partners__slider">
+                    <div class="partners__track">
+                        <img src="assets/icons/partner-1.svg" alt="Partner">
+                        <img src="assets/icons/partner-2.svg" alt="Partner">
+                        <img src="assets/icons/partner-3.svg" alt="Partner">
+                        <img src="assets/icons/partner-4.svg" alt="Partner">
+                        <img src="assets/icons/partner-5.svg" alt="Partner">
+                        <img src="assets/icons/partner-1.svg" alt="Partner">
+                        <img src="assets/icons/partner-2.svg" alt="Partner">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SERVICES BENTO GRID ========== -->
+        <section class="services">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2 class="section-title">Ключові <span class="text-accent">напрямки</span></h2>
+                    <p class="section-desc">Повний цикл реалізації об'єктів будь-якої складності — від концепції до введення в експлуатацію</p>
+                </div>
+                
+                <div class="bento-grid">
+                    <div class="bento-card bento-card--large" data-aos="fade-up" data-aos-delay="0">
+                        <div class="bento-card__image" style="background-image: url('assets/images/service-commercial.jpg');"></div>
+                        <div class="bento-card__overlay"></div>
+                        <div class="bento-card__content">
+                            <div class="bento-card__icon">🏗️</div>
+                            <h3 class="bento-card__title">Комерційна нерухомість</h3>
+                            <p class="bento-card__text">Бізнес-центри класу А, ТРЦ, багатофункціональні комплекси та готелі</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bento-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="bento-card__image" style="background-image: url('assets/images/service-industrial.jpg');"></div>
+                        <div class="bento-card__overlay"></div>
+                        <div class="bento-card__content">
+                            <div class="bento-card__icon">🏭</div>
+                            <h3 class="bento-card__title">Промислові об'єкти</h3>
+                            <p class="bento-card__text">Заводи, логістичні хаби, складські комплекси "під ключ"</p>
+                        </div>
+                    </div>
+
+                    <div class="bento-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="bento-card__image" style="background-image: url('assets/images/service-residential.jpg');"></div>
+                        <div class="bento-card__overlay"></div>
+                        <div class="bento-card__content">
+                            <div class="bento-card__icon">🏘️</div>
+                            <h3 class="bento-card__title">Житлова забудова</h3>
+                            <p class="bento-card__text">Квартальні комплекси преміум та бізнес-класу</p>
+                        </div>
+                    </div>
+
+                    <div class="bento-card bento-card--wide" data-aos="fade-up" data-aos-delay="200">
+                        <div class="bento-card__image" style="background-image: url('assets/images/service-infra.jpg');"></div>
+                        <div class="bento-card__overlay"></div>
+                        <div class="bento-card__content">
+                            <div class="bento-card__icon">🌉</div>
+                            <h3 class="bento-card__title">Інфраструктурні проєкти</h3>
+                            <p class="bento-card__text">Мости, дорожні розв'язки, аеропорти, гідротехнічні споруди (ліцензія СС3)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== ADVANTAGES SECTION ========== -->
+        <section class="advantages">
+            <div class="container">
+                <div class="advantages__grid">
+                    <div class="advantages__content" data-aos="fade-right">
+                        <span class="badge">Чому обирають нас</span>
+                        <h2 class="advantages__title">Інженерна досконалість<br>у кожному <span class="text-accent">проєкті</span></h2>
+                        <ul class="advantages__list">
+                            <li>
+                                <div class="advantages__icon">✓</div>
+                                <div>
+                                    <strong>EPC-контракти "під ключ"</strong>
+                                    <p>Повна відповідальність від проєктування до здачі об'єкта</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="advantages__icon">✓</div>
+                                <div>
+                                    <strong>Власний парк техніки — 450+ одиниць</strong>
+                                    <p>Мінімізація ризиків та контроль термінів</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="advantages__icon">✓</div>
+                                <div>
+                                    <strong>Міжнародні сертифікати ISO</strong>
+                                    <p>9001, 14001, 45001 — гарантія якості та безпеки</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="advantages__icon">✓</div>
+                                <div>
+                                    <strong>Фінансові гарантії</strong>
+                                    <p>Страхування ризиків та банківські гарантії</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="advantages__image" data-aos="fade-left">
+                        <img src="assets/images/advantages.jpg" alt="Наші переваги">
+                        <div class="advantages__badge">12+ років<br>успішної роботи</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== FEATURED PROJECTS ========== -->
+        <section class="featured-projects">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2 class="section-title">Реалізовані <span class="text-accent">проєкти</span></h2>
+                    <p class="section-desc">Масштабні об'єкти, якими ми пишаємося</p>
+                </div>
+
+                <div class="projects-showcase">
+                    <div class="project-card" data-aos="fade-up" data-aos-delay="0">
+                        <div class="project-card__image">
+                            <img src="assets/images/project-1.jpg" alt="Apex Tower">
+                            <div class="project-card__category">Комерційний</div>
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Apex Business Center</h3>
+                            <p class="project-card__location">м. Київ, 2024</p>
+                            <p class="project-card__desc">Бізнес-центр класу А, 45 000 м², 22 поверхи</p>
+                            <a href="projects.html" class="project-card__link">Детальніше →</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="project-card__image">
+                            <img src="assets/images/project-2.jpg" alt="North Hub">
+                            <div class="project-card__category">Промисловий</div>
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">North Logistics Hub</h3>
+                            <p class="project-card__location">м. Львів, 2023</p>
+                            <p class="project-card__desc">Логістичний центр класу А+, 120 000 м²</p>
+                            <a href="projects.html" class="project-card__link">Детальніше →</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="project-card__image">
+                            <img src="assets/images/project-3.jpg" alt="Green Urban">
+                            <div class="project-card__category">Житловий</div>
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Green Urban Park</h3>
+                            <p class="project-card__location">м. Одеса, 2024</p>
+                            <p class="project-card__desc">Житловий комплекс преміум-класу, 8 корпусів</p>
+                            <a href="projects.html" class="project-card__link">Детальніше →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="projects__cta" data-aos="fade-up">
+                    <a href="projects.html" class="btn btn--outline-primary">Всі проєкти →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CTA / TENDER FORM ========== -->
+        <section id="tender-form" class="tender-section">
+            <div class="container">
+                <div class="tender-card" data-aos="fade-up">
+                    <div class="tender-card__header">
+                        <h2 class="tender-card__title">Шукаєте надійного <span class="text-accent">генпідрядника?</span></h2>
+                        <p class="tender-card__subtitle">Надішліть технічне завдання — отримаєте комерційну пропозицію за 3 робочі дні</p>
+                    </div>
+                    
+                    <div class="tender-card__body">
+                        <div class="tender-card__info">
+                            <div class="info-item">
+                                <div class="info-item__icon">📋</div>
+                                <div>
+                                    <h4>Безкоштовний аудит документації</h4>
+                                    <p>Наші інженери проаналізують ваше ТЗ</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-item__icon">📊</div>
+                                <div>
+                                    <h4>Прозорий кошторис</h4>
+                                    <p>Детальний розрахунок з обґрунтуванням</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-item__icon">📄</div>
+                                <div>
+                                    <h4>Корпоративна презентація</h4>
+                                    <a href="assets/docs/presentation.pdf" download class="link-download">
+                                        Завантажити PDF (12 MB) →
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <form class="tender-form" id="tenderForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" id="name" required>
+                                    <label for="name">Ваше ім'я та посада</label>
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" id="company" required>
+                                    <label for="company">Назва компанії</label>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="email" id="email" required>
+                                    <label for="email">Email для комерційної пропозиції</label>
+                                </div>
+                                <div class="form-group">
+                                    <input type="tel" id="phone">
+                                    <label for="phone">Телефон (необов'язково)</label>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <textarea id="message" rows="3"></textarea>
+                                <label for="message">Додаткова інформація про проєкт</label>
+                            </div>
+
+                            <div class="file-upload">
+                                <label class="file-upload__label">
+                                    <input type="file" id="project-file" multiple class="file-upload__input">
+                                    <span class="file-upload__btn">📎 Прикріпити ТЗ / документацію</span>
+                                    <span class="file-upload__status">Файли не обрано (до 50 МБ)</span>
+                                </label>
+                            </div>
+
+                            <div class="form-checkbox">
+                                <input type="checkbox" id="privacy" required>
+                                <label for="privacy">Я погоджуюсь з <a href="assets/docs/privacy-policy.pdf" target="_blank">політикою конфіденційності</a></label>
+                            </div>
+
+                            <button type="submit" class="btn btn--primary btn--full btn--lg">
+                                Надіслати документацію на розрахунок
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <div class="logo">
+                        <span class="logo__text">Urban<span class="logo__accent">Core</span></span>
+                    </div>
+                    <p class="footer__mission">Інженерна точність, що трансформує міста.</p>
+                    <p class="footer__copyright">© 2026 UrbanCore Construction.<br>Всі права захищено.</p>
+                </div>
+                
+                <div class="footer__nav">
+                    <h4 class="footer__title">Навігація</h4>
+                    <ul class="footer__list">
+                        <li><a href="about.html">Про компанію</a></li>
+                        <li><a href="projects.html">Реалізовані об'єкти</a></li>
+                        <li><a href="contact.html">Тендерному комітету</a></li>
+                        <li><a href="#tender-form">Надіслати ТЗ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__contacts">
+                    <h4 class="footer__title">Контакти</h4>
+                    <p class="footer__contact-item">
+                        <span>📧 Тендерний відділ:</span>
+                        <a href="mailto:tender@urbancore.com">tender@urbancore.com</a>
+                    </p>
+                    <p class="footer__contact-item">
+                        <span>📞 Головний офіс:</span>
+                        <a href="tel:+380441234567">+380 (44) 123-45-67</a>
+                    </p>
+                    <p class="footer__contact-item">
+                        <span>📍 Адреса:</span>
+                        м. Київ, вул. Архітекторська, 15
+                    </p>
+                </div>
+
+                <div class="footer__social">
+                    <h4 class="footer__title">Соціальні мережі</h4>
+                    <div class="footer__social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <a href="assets/docs/privacy-policy.pdf" target="_blank">Політика конфіденційності</a>
+                <a href="#">Умови використання</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/form.js"></script>
+    
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+        
+        // Video background fallback
+        document.addEventListener('DOMContentLoaded', function() {
+            const video = document.querySelector('.hero__bg video');
+            if (video) {
+                video.play().catch(e => {
+                    console.log('Video autoplay prevented:', e);
+                });
+            }
+        });
+    </script>
+</body>
+</html>
