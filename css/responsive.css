@@ -1,0 +1,103 @@
+﻿/* ========== RESPONSIVE STYLES ========== */
+
+/* Tablet */
+@media (max-width: 992px) {
+    .container {
+        max-width: 100%;
+        padding: 0 24px;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .logo__text {
+        font-size: 1.25rem;
+    }
+    
+    .logo__img {
+        width: 35px;
+        height: 35px;
+    }
+}
+
+/* Mobile Landscape */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 20px;
+    }
+    
+    .section-title {
+        font-size: 1.75rem;
+    }
+    
+    .section-desc {
+        font-size: 0.875rem;
+    }
+    
+    /* Burger menu active styles */
+    body.menu-open {
+        overflow: hidden;
+    }
+}
+
+/* Mobile Portrait */
+@media (max-width: 576px) {
+    .container {
+        padding: 0 16px;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .badge {
+        font-size: 0.65rem;
+    }
+    
+    .btn {
+        padding: 8px 18px;
+        font-size: 0.8125rem;
+    }
+    
+    .btn--lg {
+        padding: 10px 24px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 380px) {
+    .container {
+        padding: 0 12px;
+    }
+    
+    .logo__text {
+        font-size: 1rem;
+    }
+    
+    .logo__img {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .header,
+    .footer,
+    .hero__scroll,
+    .burger,
+    .btn {
+        display: none;
+    }
+    
+    body {
+        background: white;
+        color: black;
+    }
+    
+    .container {
+        max-width: 100%;
+        padding: 0;
+    }
+}

@@ -1,0 +1,74 @@
+﻿[
+    {
+        "id": 1,
+        "title": "Apex Business Center",
+        "category": "commercial",
+        "image": "assets/images/project-1.jpg",
+        "description": "Бізнес-центр класу А+",
+        "area": "45 000 м²",
+        "floors": 22,
+        "year": 2024,
+        "location": "м. Київ",
+        "features": ["Панорамне скління", "Підземний паркінг на 500 місць", "Сертифікат LEED Gold"]
+    },
+    {
+        "id": 2,
+        "title": "North Logistics Hub",
+        "category": "industrial",
+        "image": "assets/images/project-2.jpg",
+        "description": "Логістичний центр класу А+",
+        "area": "120 000 м²",
+        "floors": 1,
+        "year": 2023,
+        "location": "м. Львів",
+        "features": ["Автоматизована система складування", "Залізнична гілка", "Сонячна електростанція"]
+    },
+    {
+        "id": 3,
+        "title": "Green Urban Park",
+        "category": "residential",
+        "image": "assets/images/project-3.jpg",
+        "description": "Житловий комплекс преміум-класу",
+        "area": "85 000 м²",
+        "floors": "8-16",
+        "year": 2024,
+        "location": "м. Одеса",
+        "features": ["Закрита територія", "Підземний паркінг", "Фітнес-центр, СПА"]
+    },
+    {
+        "id": 4,
+        "title": "Dnipro Bridge Crossing",
+        "category": "infrastructure",
+        "image": "assets/images/project-4.jpg",
+        "description": "Вантовий міст через р. Дніпро",
+        "length": "1 200 м",
+        "floors": null,
+        "year": 2025,
+        "location": "м. Запоріжжя",
+        "features": ["6 смуг руху", "Пішохідна зона", "Антикорозійне покриття"]
+    },
+    {
+        "id": 5,
+        "title": "Industrial Park Tech",
+        "category": "industrial",
+        "image": "assets/images/project-5.jpg",
+        "description": "Індустріальний парк для високотехнологічних виробництв",
+        "area": "250 000 м²",
+        "floors": "1-2",
+        "year": 2024,
+        "location": "м. Харків",
+        "features": ["Чисті приміщення класу ISO 7", "Автоматизована логістика", "Власна підстанція"]
+    },
+    {
+        "id": 6,
+        "title": "Riverside Complex",
+        "category": "commercial",
+        "image": "assets/images/project-6.jpg",
+        "description": "Багатофункціональний комплекс",
+        "area": "95 000 м²",
+        "floors": 35,
+        "year": 2025,
+        "location": "м. Київ",
+        "features": ["Офіси класу А", "Торговельна галерея", "Готель 5*"]
+    }
+]
